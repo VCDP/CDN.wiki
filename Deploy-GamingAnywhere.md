@@ -5,7 +5,7 @@
 * [Running the Cloud Game on windows](#Running-the-Cloud-Game-on-windows)
 ## Setup Server 
 Prerequisites
-* Install Ubuntu 16.04 on CDN-Transcode Server, and configure the IP address & proxy properlly.
+* Install Ubuntu 16.04, and configure the IP address & proxy properlly.
 * Install the third-party dependency Libraries and tools.
 ```
 sudo apt-get update
